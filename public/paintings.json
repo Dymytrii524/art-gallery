@@ -1,0 +1,42 @@
+[
+  {
+    "id": "van-gogh-irises",
+    "title": "Irises",
+    "year": 1889,
+    "author": "Vincent van Gogh",
+    "size": "71 × 93 cm",
+    "location": "J. Paul Getty Museum (Los Angeles)",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Vincent_van_Gogh_-_Irises_-_Google_Art_Project.jpg/320px-Vincent_van_Gogh_-_Irises_-_Google_Art_Project.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Vincent_van_Gogh_-_Irises_-_Google_Art_Project.jpg"
+  },
+  {
+    "id": "van-gogh-starry-night",
+    "title": "The Starry Night",
+    "year": 1889,
+    "author": "Vincent van Gogh",
+    "size": "73.7 × 92.1 cm",
+    "location": "Museum of Modern Art (New York)",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/The_Starry_Night_-_Vincent_van_Gogh.jpg/320px-The_Starry_Night_-_Vincent_van_Gogh.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Starry_Night_-_Vincent_van_Gogh.jpg"
+  },
+  {
+    "id": "van-gogh-cafe-terrace",
+    "title": "Caf\u00e9 Terrace at Night",
+    "year": 1888,
+    "author": "Vincent van Gogh",
+    "size": "80.7 × 65.3 cm",
+    "location": "Kr\u00f6ller-M\u00fcller Museum (Netherlands)",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/320px-Vincent_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Vincent_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg"
+  },
+  {
+    "id": "rembrandt-night-watch",
+    "title": "The Night Watch",
+    "year": 1642,
+    "author": "Rembrandt van Rijn",
+    "size": "363 × 437 cm",
+    "location": "Rijksmuseum (Amsterdam)",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/The_Nightwatch_by_Rembrandt.jpg/320px-The_Nightwatch_by_Rembrandt.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/The_Nightwatch_by_Rembrandt.jpg"
+  }
+]
